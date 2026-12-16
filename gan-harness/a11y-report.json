@@ -9,7 +9,7 @@
     "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
    },
    {
-    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].uppercase.text-accent",
+    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].text-xs.text-accent",
     "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-accent\">Aperçu du rapport</p>",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
@@ -19,7 +19,7 @@
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
-    "target": ".max-w-md.text-ink-muted.mt-4",
+    "target": ".max-w-md.mt-4.text-ink-muted",
     "html": "<p class=\"mt-4 max-w-md text-base leading-relaxed text-ink-muted\">Chaque section répond à une question que se ",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
@@ -45,16 +45,81 @@
    },
    {
     "target": ".mt-9",
-    "html": "<a class=\"mt-9 inline-flex items-center gap-2 text-sm font-semibold text-accent transition-all hover:gap-3\" hr",
+    "html": "<a class=\"mt-9 inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.14em] text",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
-    "target": ".max-w-3xl.text-center.px-5 > .tracking-\\[0\\.18em\\].uppercase.text-accent",
+    "target": ".blueprint-grid > .text-2xl",
+    "html": "<h3 class=\"font-display text-2xl font-semibold tracking-tight\">Toyota Corolla 2018</h3>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".mt-1.text-ink-muted.text-\\[11px\\]",
+    "html": "<p class=\"mt-1 font-mono text-[11px] text-ink-muted\">ZRE172L · Berline · 4 cyl. 1,8 L</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".border-amber-400\\/25 > div > .text-paper.text-sm",
+    "html": "<p class=\"text-sm font-semibold text-paper\">Score de confiance</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".tracking-\\[0\\.12em\\].mt-0\\.5.text-ink-muted",
+    "html": "<p class=\"mt-0.5 font-mono text-[10px] uppercase tracking-[0.12em] text-ink-muted\">Profil de démonstration</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".text-amber-300.text-2xl.font-display",
+    "html": "<p class=\"font-display text-2xl font-semibold text-amber-300\">73<span class=\"text-sm font-medium text-amber-30",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".text-amber-300\\/70",
+    "html": "<span class=\"text-sm font-medium text-amber-300/70\">/100</span>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(1) > .text-paper\\/90",
+    "html": "<span class=\"text-paper/90\">Historique sinistres</span>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(1) > .text-right.gap-1\\.5.font-medium",
+    "html": "<span class=\"flex items-center gap-1.5 text-right font-mono text-[11px] font-medium text-accent\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(2) > .text-paper\\/90",
+    "html": "<span class=\"text-paper/90\">Kilométrage</span>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".text-amber-300.text-right.gap-1\\.5",
+    "html": "<span class=\"flex items-center gap-1.5 text-right font-mono text-[11px] font-medium text-amber-300\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(3) > .text-paper\\/90",
+    "html": "<span class=\"text-paper/90\">Import &amp; douane</span>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(3) > .text-right.gap-1\\.5.font-medium",
+    "html": "<span class=\"flex items-center gap-1.5 text-right font-mono text-[11px] font-medium text-accent\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".pt-3.border-white\\/10.border-t",
+    "html": "<p class=\"mt-4 border-t border-white/10 pt-3 font-mono text-[10px] leading-relaxed text-ink-muted\">Données con",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".max-w-3xl.text-center.mx-auto > .tracking-\\[0\\.18em\\].text-xs.text-accent",
     "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-accent\">Prêt à vérifier ?</p>",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
-    "target": ".max-w-3xl.text-center.px-5 > .text-3xl.sm\\:text-4xl",
+    "target": ".max-w-3xl.text-center.mx-auto > .text-3xl.sm\\:text-4xl",
     "html": "<h2 class=\"mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl\">Ne signez pas avant d'avoir lu",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
@@ -65,7 +130,7 @@
    },
    {
     "target": ".underline-offset-4",
-    "html": "<a class=\"inline-flex items-center rounded-xl px-5 py-3.5 text-sm font-semibold text-paper underline-offset-4 ",
+    "html": "<a class=\"inline-flex items-center rounded-[4px] px-5 py-3.5 text-sm font-semibold text-paper underline-offset",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    }
   ]
@@ -80,7 +145,7 @@
     "summary": "Fix any of the following: Element's background color could not be determined because it partially overlaps other elements"
    },
    {
-    "target": ".z-10",
+    "target": ".inline-block > .z-10.relative",
     "html": "<span class=\"relative z-10\">l'histoire</span>",
     "summary": "Fix any of the following: Element's background color could not be determined because it's partially obscured by another element"
    },
@@ -95,7 +160,7 @@
     "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
    },
    {
-    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].uppercase.text-accent",
+    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].text-xs.text-accent",
     "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-accent\">Aperçu du rapport</p>",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
@@ -105,7 +170,7 @@
     "summary": "Fix any of the following: Element's background color could not be determined because it partially overlaps other elements"
    },
    {
-    "target": ".max-w-md.text-ink-muted.mt-4",
+    "target": ".max-w-md.mt-4.text-ink-muted",
     "html": "<p class=\"mt-4 max-w-md text-base leading-relaxed text-ink-muted\">Chaque section répond à une question que se ",
     "summary": "Fix any of the following: Element's background color could not be determined because it's partially obscured by another element"
    },
@@ -131,16 +196,81 @@
    },
    {
     "target": ".mt-9",
-    "html": "<a class=\"mt-9 inline-flex items-center gap-2 text-sm font-semibold text-accent transition-all hover:gap-3\" hr",
+    "html": "<a class=\"mt-9 inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.14em] text",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
-    "target": ".max-w-3xl.text-center.px-5 > .tracking-\\[0\\.18em\\].uppercase.text-accent",
+    "target": ".blueprint-grid > .text-2xl",
+    "html": "<h3 class=\"font-display text-2xl font-semibold tracking-tight\">Toyota Corolla 2018</h3>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".mt-1.text-ink-muted.text-\\[11px\\]",
+    "html": "<p class=\"mt-1 font-mono text-[11px] text-ink-muted\">ZRE172L · Berline · 4 cyl. 1,8 L</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".border-amber-400\\/25 > div > .text-paper",
+    "html": "<p class=\"text-sm font-semibold text-paper\">Score de confiance</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".tracking-\\[0\\.12em\\].mt-0\\.5.text-ink-muted",
+    "html": "<p class=\"mt-0.5 font-mono text-[10px] uppercase tracking-[0.12em] text-ink-muted\">Profil de démonstration</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".text-amber-300.text-2xl.font-display",
+    "html": "<p class=\"font-display text-2xl font-semibold text-amber-300\">73<span class=\"text-sm font-medium text-amber-30",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".text-amber-300\\/70",
+    "html": "<span class=\"text-sm font-medium text-amber-300/70\">/100</span>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(1) > .text-paper\\/90",
+    "html": "<span class=\"text-paper/90\">Historique sinistres</span>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(1) > .text-right.gap-1\\.5.text-accent",
+    "html": "<span class=\"flex items-center gap-1.5 text-right font-mono text-[11px] font-medium text-accent\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(2) > .text-paper\\/90",
+    "html": "<span class=\"text-paper/90\">Kilométrage</span>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".text-amber-300.text-right.gap-1\\.5",
+    "html": "<span class=\"flex items-center gap-1.5 text-right font-mono text-[11px] font-medium text-amber-300\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(3) > .text-paper\\/90",
+    "html": "<span class=\"text-paper/90\">Import &amp; douane</span>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:pb-0.last\\:border-b-0.border-white\\/10:nth-child(3) > .text-right.gap-1\\.5.text-accent",
+    "html": "<span class=\"flex items-center gap-1.5 text-right font-mono text-[11px] font-medium text-accent\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".pt-3.border-white\\/10.border-t",
+    "html": "<p class=\"mt-4 border-t border-white/10 pt-3 font-mono text-[10px] leading-relaxed text-ink-muted\">Données con",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".max-w-3xl.text-center.mx-auto > .tracking-\\[0\\.18em\\].text-xs.text-accent",
     "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-accent\">Prêt à vérifier ?</p>",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
-    "target": ".max-w-3xl.text-center.px-5 > .text-3xl.sm\\:text-4xl",
+    "target": ".max-w-3xl.text-center.mx-auto > .text-3xl.sm\\:text-4xl",
     "html": "<h2 class=\"mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl\">Ne signez pas avant d'avoir lu",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
@@ -151,7 +281,7 @@
    },
    {
     "target": ".underline-offset-4",
-    "html": "<a class=\"inline-flex items-center rounded-xl px-5 py-3.5 text-sm font-semibold text-paper underline-offset-4 ",
+    "html": "<a class=\"inline-flex items-center rounded-[4px] px-5 py-3.5 text-sm font-semibold text-paper underline-offset",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    }
   ]
@@ -164,6 +294,111 @@
     "target": "text",
     "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#F2F8FB\" style=\"font-family: &quo",
     "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
+   },
+   {
+    "target": ".tracking-\\[0\\.14em\\].text-ink-muted",
+    "html": "<p class=\"font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-ink-muted\">Score de confiance</",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".gap-4 > div > .mt-1\\.5.leading-relaxed.text-xs",
+    "html": "<p class=\"mt-1.5 text-xs leading-relaxed text-ink-muted\">Synthèse simulée du dossier pour cette démonstration.",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(1) > .min-w-0 > .text-paper.text-sm",
+    "html": "<p class=\"text-sm font-medium text-paper\">Historique sinistres</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(1) > .min-w-0 > .mt-0\\.5.text-xs.text-ink-muted",
+    "html": "<p class=\"mt-0.5 text-xs text-ink-muted\">Aucun signalement</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(1) > .gap-1.border-accent\\/40.bg-accent\\/15",
+    "html": "<span class=\"inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-[2px] border px-1.5 py-0.5 font",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(2) > .min-w-0 > .text-paper.text-sm",
+    "html": "<p class=\"text-sm font-medium text-paper\">Kilométrage</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(2) > .min-w-0 > .mt-0\\.5.text-xs.text-ink-muted",
+    "html": "<p class=\"mt-0.5 text-xs text-ink-muted\">Cohérent · 84 200 km</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(2) > .gap-1.border-accent\\/40.bg-accent\\/15",
+    "html": "<span class=\"inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-[2px] border px-1.5 py-0.5 font",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(3) > .min-w-0 > .text-paper.text-sm",
+    "html": "<p class=\"text-sm font-medium text-paper\">Vol &amp; recherche</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(3) > .min-w-0 > .mt-0\\.5.text-xs.text-ink-muted",
+    "html": "<p class=\"mt-0.5 text-xs text-ink-muted\">Aucune déclaration</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(3) > .gap-1.border-accent\\/40.bg-accent\\/15",
+    "html": "<span class=\"inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-[2px] border px-1.5 py-0.5 font",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(4) > .min-w-0 > .text-paper.text-sm",
+    "html": "<p class=\"text-sm font-medium text-paper\">Gage &amp; crédit</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(4) > .min-w-0 > .mt-0\\.5.text-xs.text-ink-muted",
+    "html": "<p class=\"mt-0.5 text-xs text-ink-muted\">Aucun gage enregistré</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(4) > .gap-1.border-accent\\/40.bg-accent\\/15",
+    "html": "<span class=\"inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-[2px] border px-1.5 py-0.5 font",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(5) > .min-w-0 > .text-paper.text-sm",
+    "html": "<p class=\"text-sm font-medium text-paper\">Import &amp; douane</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(5) > .min-w-0 > .mt-0\\.5.text-xs.text-ink-muted",
+    "html": "<p class=\"mt-0.5 text-xs text-ink-muted\">Import déclaré · Dakar</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(5) > .gap-1.border-accent\\/40.bg-accent\\/15",
+    "html": "<span class=\"inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-[2px] border px-1.5 py-0.5 font",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(6) > .min-w-0 > .text-paper.text-sm",
+    "html": "<p class=\"text-sm font-medium text-paper\">Rappels constructeur</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(6) > .min-w-0 > .mt-0\\.5.text-xs.text-ink-muted",
+    "html": "<p class=\"mt-0.5 text-xs text-ink-muted\">Aucun rappel actif</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".last\\:border-b-0.items-start.py-3:nth-child(6) > .gap-1.border-accent\\/40.bg-accent\\/15",
+    "html": "<span class=\"inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-[2px] border px-1.5 py-0.5 font",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".p-3",
+    "html": "<p class=\"mt-2 rounded-[4px] border border-dashed border-white/15 bg-white/[0.03] p-3 text-[11px] leading-rela",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    }
   ]
  },

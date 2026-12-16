@@ -19,7 +19,9 @@ export function LogoMark({ className = 'h-9 w-9' }: { className?: string }) {
 export function Logo({ inverted = false }: { inverted?: boolean }) {
   return (
     <span className="inline-flex items-center gap-2.5">
-      <LogoMark />
+      <span className={inverted ? 'inline-flex rounded-[10px] ring-1 ring-white/20' : 'inline-flex'}>
+        <LogoMark />
+      </span>
       <span
         className={`font-display text-lg font-semibold tracking-tight ${
           inverted ? 'text-paper' : 'text-ink'

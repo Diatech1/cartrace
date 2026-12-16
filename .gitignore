@@ -4,3 +4,5 @@ coverage
 *.local
 .DS_Store
 gan-harness/screenshots
+.vite-dev.log
+gh-auth*.log

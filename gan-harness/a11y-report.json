@@ -1,0 +1,180 @@
+{
+ "home-desktop": {
+  "violations": [],
+  "passes": 48,
+  "incomplete": [
+   {
+    "target": "text",
+    "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#0A0F1C\" style=\"font-family: &quo",
+    "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
+   },
+   {
+    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].uppercase.text-lime",
+    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-lime\">Aperçu du rapport</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".lg\\:grid-cols-\\[0\\.85fr_1\\.15fr\\] > .reveal.is-visible:nth-child(1) > .text-3xl.sm\\:text-4xl",
+    "html": "<h2 class=\"mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl\">Un rapport lisible, pas un pav",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".max-w-md.text-ink-muted.mt-4",
+    "html": "<p class=\"mt-4 max-w-md text-base leading-relaxed text-ink-muted\">Chaque section répond à une question que se ",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".leading-snug.text-\\[15px\\].text-paper\\/90:nth-child(1)",
+    "html": "<li class=\"flex items-start gap-3 text-[15px] leading-snug text-paper/90\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".leading-snug.text-\\[15px\\].text-paper\\/90:nth-child(2)",
+    "html": "<li class=\"flex items-start gap-3 text-[15px] leading-snug text-paper/90\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".leading-snug.text-\\[15px\\].text-paper\\/90:nth-child(3)",
+    "html": "<li class=\"flex items-start gap-3 text-[15px] leading-snug text-paper/90\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".leading-snug.text-\\[15px\\].text-paper\\/90:nth-child(4)",
+    "html": "<li class=\"flex items-start gap-3 text-[15px] leading-snug text-paper/90\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".mt-9",
+    "html": "<a class=\"mt-9 inline-flex items-center gap-2 text-sm font-semibold text-lime transition-all hover:gap-3\" href",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".max-w-3xl.text-center.px-5 > .tracking-\\[0\\.18em\\].uppercase.text-lime",
+    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-lime\">Prêt à vérifier ?</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".max-w-3xl.text-center.px-5 > .text-3xl.sm\\:text-4xl",
+    "html": "<h2 class=\"mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl\">Ne signez pas avant d'avoir lu",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".text-paper\\/75",
+    "html": "<p class=\"mx-auto mt-4 max-w-xl text-base leading-relaxed text-paper/75\">Le décodage constructeur est gratuit ",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".underline-offset-4",
+    "html": "<a class=\"inline-flex items-center rounded-xl px-5 py-3.5 text-sm font-semibold text-paper underline-offset-4 ",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   }
+  ]
+ },
+ "home-mobile": {
+  "violations": [],
+  "passes": 48,
+  "incomplete": [
+   {
+    "target": "h1",
+    "html": "<h1 class=\"mt-6 font-display text-4xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl lg:text",
+    "summary": "Fix any of the following: Element's background color could not be determined because it partially overlaps other elements"
+   },
+   {
+    "target": ".z-10",
+    "html": "<span class=\"relative z-10\">l'histoire</span>",
+    "summary": "Fix any of the following: Element's background color could not be determined because it's partially obscured by another element"
+   },
+   {
+    "target": ".max-w-xl.text-lg.mt-6",
+    "html": "<p class=\"mt-6 max-w-xl text-lg leading-relaxed text-muted\">CarTrace décode le numéro de châssis d'une voiture",
+    "summary": "Fix any of the following: Element's background color could not be determined because it's partially obscured by another element"
+   },
+   {
+    "target": "text",
+    "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#0A0F1C\" style=\"font-family: &quo",
+    "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
+   },
+   {
+    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].uppercase.text-lime",
+    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-lime\">Aperçu du rapport</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".lg\\:grid-cols-\\[0\\.85fr_1\\.15fr\\] > .reveal.is-visible:nth-child(1) > .text-3xl.sm\\:text-4xl",
+    "html": "<h2 class=\"mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl\">Un rapport lisible, pas un pav",
+    "summary": "Fix any of the following: Element's background color could not be determined because it partially overlaps other elements"
+   },
+   {
+    "target": ".max-w-md.text-ink-muted.mt-4",
+    "html": "<p class=\"mt-4 max-w-md text-base leading-relaxed text-ink-muted\">Chaque section répond à une question que se ",
+    "summary": "Fix any of the following: Element's background color could not be determined because it's partially obscured by another element"
+   },
+   {
+    "target": ".leading-snug.text-paper\\/90.text-\\[15px\\]:nth-child(1)",
+    "html": "<li class=\"flex items-start gap-3 text-[15px] leading-snug text-paper/90\">",
+    "summary": "Fix any of the following: Element's background color could not be determined because it partially overlaps other elements"
+   },
+   {
+    "target": ".leading-snug.text-paper\\/90.text-\\[15px\\]:nth-child(2)",
+    "html": "<li class=\"flex items-start gap-3 text-[15px] leading-snug text-paper/90\">",
+    "summary": "Fix any of the following: Element's background color could not be determined because it partially overlaps other elements"
+   },
+   {
+    "target": ".leading-snug.text-paper\\/90.text-\\[15px\\]:nth-child(3)",
+    "html": "<li class=\"flex items-start gap-3 text-[15px] leading-snug text-paper/90\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".leading-snug.text-paper\\/90.text-\\[15px\\]:nth-child(4)",
+    "html": "<li class=\"flex items-start gap-3 text-[15px] leading-snug text-paper/90\">",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".mt-9",
+    "html": "<a class=\"mt-9 inline-flex items-center gap-2 text-sm font-semibold text-lime transition-all hover:gap-3\" href",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".max-w-3xl.text-center.px-5 > .tracking-\\[0\\.18em\\].uppercase.text-lime",
+    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-lime\">Prêt à vérifier ?</p>",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".max-w-3xl.text-center.px-5 > .text-3xl.sm\\:text-4xl",
+    "html": "<h2 class=\"mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl\">Ne signez pas avant d'avoir lu",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".text-paper\\/75",
+    "html": "<p class=\"mx-auto mt-4 max-w-xl text-base leading-relaxed text-paper/75\">Le décodage constructeur est gratuit ",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   },
+   {
+    "target": ".underline-offset-4",
+    "html": "<a class=\"inline-flex items-center rounded-xl px-5 py-3.5 text-sm font-semibold text-paper underline-offset-4 ",
+    "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
+   }
+  ]
+ },
+ "report-demo": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   {
+    "target": "text",
+    "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#F7F4EC\" style=\"font-family: &quo",
+    "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
+   }
+  ]
+ },
+ "report-invalid": {
+  "violations": [],
+  "passes": 33,
+  "incomplete": []
+ },
+ "report-error": {
+  "violations": [],
+  "passes": 35,
+  "incomplete": []
+ }
+}

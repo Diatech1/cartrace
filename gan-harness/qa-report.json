@@ -1,0 +1,64 @@
+{
+  "consoleErrors": [],
+  "checks": {
+    "invalidVinAlert": "Un VIN comporte exactement 17 caractères (actuellement 6).",
+    "invalidVinAriaInvalid": "true",
+    "liveH1": "2018 Toyota Corolla",
+    "liveSourceChip": 1,
+    "liveTitle": "2018 Toyota Corolla — Rapport VIN | CarTrace",
+    "faq": {
+      "before": "false",
+      "after": "true",
+      "panelVisible": true
+    },
+    "hashNav": {
+      "hash": "#tarifs",
+      "tarifsTop": 88
+    },
+    "pricingNote": "Démo : le paiement en ligne et les abonnements ne sont pas encore activés. Écrivez-nous à contact@cartrace.sn.",
+    "mobileMenu": {
+      "expanded": "true",
+      "items": 5
+    },
+    "mobileMenuAfterNav": {
+      "menuGone": true,
+      "hash": "#tarifs"
+    },
+    "invalidRouteH1": "Ce VIN est invalide"
+  },
+  "viewports": {
+    "mobile": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "h1": "Un VIN. Toute l'histoire du véhicule.",
+      "sections": 9,
+      "title": "CarTrace — Vérification VIN au Sénégal"
+    },
+    "tablet": {
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "h1": "Un VIN. Toute l'histoire du véhicule.",
+      "sections": 9,
+      "title": "CarTrace — Vérification VIN au Sénégal"
+    },
+    "desktop": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "h1": "Un VIN. Toute l'histoire du véhicule.",
+      "sections": 9,
+      "title": "CarTrace — Vérification VIN au Sénégal"
+    },
+    "report-mobile": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "h1": "2003 Honda Accord",
+      "title": "2003 Honda Accord — Rapport VIN | CarTrace"
+    },
+    "report-desktop": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "h1": "2003 Honda Accord",
+      "title": "2003 Honda Accord — Rapport VIN | CarTrace"
+    }
+  }
+}

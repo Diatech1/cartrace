@@ -1,4 +1,5 @@
 import { Reveal } from './Reveal';
+import { Stamp } from './Stamp';
 import {
   AlertTriangle,
   Gauge,
@@ -76,44 +77,48 @@ export function ChecksGrid() {
               est inclus gratuitement ; les contrôles approfondis arrivent avec le rapport complet.
             </p>
           </div>
-          <div className="flex shrink-0 items-center gap-2 text-xs text-muted">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
-              2 inclus gratuitement
+          <div className="flex shrink-0 flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">
+            <span className="inline-flex items-center gap-2">
+              <span className="h-2 w-2 rounded-[1px] bg-primary" aria-hidden="true" />
+              02 inclus gratuitement
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-ink" aria-hidden="true" />
-              6 dans le rapport complet
+            <span className="inline-flex items-center gap-2">
+              <span className="h-2 w-2 rounded-[1px] bg-ink" aria-hidden="true" />
+              06 dans le rapport complet
             </span>
           </div>
         </Reveal>
 
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {CHECKS.map((check, index) => (
-            <li key={check.title} className="h-full">
-              <Reveal delay={(index % 4) * 70} className="h-full">
-                <article className="group flex h-full flex-col rounded-2xl border border-line bg-surface p-6 transition duration-300 hover:-translate-y-0.5 hover:border-line-strong hover:shadow-card">
-                  <div className="flex items-start justify-between gap-3">
-                    <span className="grid h-11 w-11 place-items-center rounded-xl bg-paper text-primary transition-colors group-hover:bg-ink group-hover:text-accent">
-                      <check.icon className="h-5 w-5" />
-                    </span>
+        <Reveal delay={80} className="mt-10">
+          <div className="overflow-hidden rounded-[6px] border border-line-strong bg-line">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line-strong bg-surface px-5 py-3 font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted sm:px-6">
+              <span>Registre des contrôles</span>
+              <span className="text-primary">08 points · 02 gratuits / 06 complets</span>
+            </div>
+            <ul className="grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
+              {CHECKS.map((check, index) => (
+                <li key={check.title} className="h-full bg-surface">
+                  <article className="group relative flex h-full flex-col p-5 transition-colors duration-200 hover:bg-paper sm:p-6">
                     <span
-                      className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${
-                        check.tier === 'Gratuit'
-                          ? 'bg-ok-soft text-primary'
-                          : 'bg-ink text-paper'
-                      }`}
-                    >
-                      {check.tier}
-                    </span>
-                  </div>
-                  <h3 className="mt-5 font-display text-base font-semibold tracking-tight text-ink">{check.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">{check.text}</p>
-                </article>
-              </Reveal>
-            </li>
-          ))}
-        </ul>
+                      className="absolute inset-y-0 left-0 w-[2px] origin-top scale-y-0 bg-primary transition-transform duration-300 group-hover:scale-y-100"
+                      aria-hidden="true"
+                    />
+                    <div className="flex items-center justify-between gap-3">
+                      <span className="font-mono text-[11px]">
+                        <span className="font-semibold text-primary">{String(index + 1).padStart(2, '0')}</span>
+                        <span className="text-muted"> / 08</span>
+                      </span>
+                      <Stamp tone={check.tier === 'Gratuit' ? 'primary' : 'ink'}>{check.tier}</Stamp>
+                    </div>
+                    <check.icon className="mt-7 h-5 w-5 text-primary" strokeWidth={1.6} />
+                    <h3 className="mt-3 font-display text-base font-semibold tracking-tight text-ink">{check.title}</h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-muted">{check.text}</p>
+                  </article>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

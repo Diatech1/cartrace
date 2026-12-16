@@ -1,5 +1,6 @@
-import { Car, Check, Copy } from './Icons';
+import { Car, Check, ShieldCheck } from './Icons';
 import { ScoreRing } from './ScoreRing';
+import { Stamp } from './Stamp';
 
 const PREVIEW_CHECKS = [
   { label: 'Historique sinistres', detail: 'Aucun signalement' },
@@ -11,73 +12,75 @@ const PREVIEW_CHECKS = [
 export function SampleReportCard() {
   return (
     <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-      <div className="absolute inset-x-6 -bottom-4 top-8 -z-10 rotate-2 rounded-[2rem] border border-line bg-accent/70" aria-hidden="true" />
-      <div className="absolute inset-x-8 -bottom-7 top-14 -z-20 -rotate-1 rounded-[2rem] border border-line bg-paper-deep" aria-hidden="true" />
+      <div className="absolute inset-0 translate-x-3.5 translate-y-3.5 rotate-[1.6deg] rounded-[6px] bg-accent" aria-hidden="true" />
+      <div className="absolute inset-0 translate-x-1.5 translate-y-1.5 rotate-[0.6deg] rounded-[6px] border border-ink/10 bg-paper-deep" aria-hidden="true" />
 
-      <article className="relative rounded-[1.75rem] border border-line bg-surface p-6 shadow-lift sm:p-7" aria-label="Aperçu d'un rapport d'exemple">
-        <div className="flex items-center justify-between gap-3">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted">Rapport d'exemple</p>
-          <span className="rounded-full border border-amber/25 bg-amber-soft px-2.5 py-1 text-[11px] font-semibold text-amber">Démo</span>
-        </div>
-
-        <div className="mt-5 flex items-start gap-4">
-          <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-ink text-accent">
-            <Car className="h-6 w-6" />
+      <article
+        className="relative overflow-hidden rounded-[6px] border border-ink/15 bg-surface shadow-[0_1px_0_rgba(10,26,47,0.04),0_28px_56px_-34px_rgba(10,26,47,0.45)]"
+        aria-label="Aperçu d'un rapport d'exemple"
+      >
+        <div className="flex items-center justify-between gap-3 border-b border-ink/10 bg-ink px-5 py-3 text-paper sm:px-6">
+          <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-paper/85">
+            CarTrace · Fiche d'essai
           </span>
-          <div>
-            <p className="font-display text-xl font-semibold tracking-tight text-ink">Toyota Land Cruiser</p>
-            <p className="mt-0.5 text-sm text-muted">2019 · V6 3,5 L · 4x4</p>
+          <Stamp tone="accent">Démo</Stamp>
+        </div>
+
+        <div className="p-5 sm:p-6">
+          <div className="flex items-start justify-between gap-4">
+            <div>
+              <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">Véhicule contrôlé</p>
+              <p className="mt-1.5 font-display text-xl font-semibold tracking-tight text-ink sm:text-2xl">Toyota Land Cruiser</p>
+              <p className="mt-1 font-mono text-[11px] text-muted">2019 · V6 3,5 L · 4x4</p>
+            </div>
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[4px] border border-line-strong bg-paper text-ink">
+              <Car className="h-5 w-5" />
+            </span>
           </div>
-        </div>
 
-        <div className="mt-5 flex items-center justify-between gap-3 rounded-xl bg-paper px-3.5 py-2.5">
-          <span className="truncate font-mono text-xs tracking-[0.08em] text-ink sm:text-sm">JTM00DEM012345678</span>
-          <span className="flex items-center gap-1.5 text-[11px] font-medium text-muted">
-            <Copy className="h-3.5 w-3.5" />
-            VIN
-          </span>
-        </div>
-
-        <div className="mt-5 flex items-center gap-4 rounded-2xl border border-line bg-paper/60 p-4">
-          <ScoreRing score={86} size={84} />
-          <div>
-            <p className="flex items-center gap-2 text-sm font-semibold text-ink">
-              Score de confiance
-              <span className="rounded-full bg-amber-soft px-2 py-0.5 text-[10px] font-semibold text-amber">Démo</span>
-            </p>
-            <p className="mt-1 text-xs leading-relaxed text-muted">Cohérence globale du dossier — donnée simulée.</p>
+          <div className="mt-5 flex items-center justify-between gap-3 rounded-[4px] border border-line-strong bg-paper px-3.5 py-2.5">
+            <span className="truncate font-mono text-xs tracking-[0.14em] text-ink sm:text-[13px]">JTM00DEM012345678</span>
+            <span className="shrink-0 font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">VIN</span>
           </div>
-        </div>
 
-        <ul className="mt-5 space-y-2.5">
-          {PREVIEW_CHECKS.map((item) => (
-            <li key={item.label} className="flex items-center justify-between gap-3 text-sm">
-              <span className="flex items-center gap-2 text-ink">
-                <span className="grid h-4 w-4 place-items-center rounded-full bg-ok-soft text-primary">
-                  <Check className="h-2.5 w-2.5" />
+          <div className="mt-4 flex items-center gap-4 rounded-[4px] border border-line bg-surface p-4">
+            <ScoreRing score={86} size={78} />
+            <div className="min-w-0">
+              <p className="flex flex-wrap items-center gap-2 font-display text-sm font-semibold text-ink">
+                Score de confiance
+                <Stamp tone="amber">Démo</Stamp>
+              </p>
+              <p className="mt-1.5 text-xs leading-relaxed text-muted">Cohérence globale du dossier — donnée simulée.</p>
+            </div>
+          </div>
+
+          <ul className="mt-4">
+            {PREVIEW_CHECKS.map((item) => (
+              <li
+                key={item.label}
+                className="flex items-center justify-between gap-3 border-t border-line py-2.5 text-sm first:border-t-0 first:pt-1"
+              >
+                <span className="flex items-center gap-2.5 text-ink">
+                  <span className="grid h-4 w-4 shrink-0 place-items-center rounded-[2px] bg-ok-soft text-primary">
+                    <Check className="h-2.5 w-2.5" />
+                  </span>
+                  {item.label}
                 </span>
-                {item.label}
-              </span>
-              <span className="text-right text-xs font-medium text-muted">{item.detail}</span>
-            </li>
-          ))}
-        </ul>
+                <span className="text-right font-mono text-[11px] text-muted">{item.detail}</span>
+              </li>
+            ))}
+          </ul>
 
-        <div className="mt-5 flex items-center justify-between gap-3 border-t border-line pt-4 text-[11px] text-muted">
-          <span>Source : NHTSA vPIC</span>
-          <span>Aperçu — contrôles simulés</span>
+          <div className="mt-3 flex items-center justify-between gap-3 border-t border-line-strong pt-3 font-mono text-[10px] uppercase tracking-[0.12em] text-muted">
+            <span>Source : NHTSA vPIC</span>
+            <span>Aperçu — contrôles simulés</span>
+          </div>
         </div>
       </article>
 
-      <div className="absolute -bottom-12 left-1/2 hidden -translate-x-1/2 items-center gap-2.5 whitespace-nowrap rounded-2xl bg-ink px-4 py-3 text-paper shadow-lift sm:flex">
-        <svg viewBox="0 0 24 24" className="h-5 w-5 text-accent" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-          <path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z" />
-          <path d="M9 12l2 2 4-4" />
-        </svg>
-        <span>
-          <span className="block text-xs font-semibold">VIN vérifié</span>
-          <span className="block text-[11px] text-ink-muted">Décodage constructeur</span>
-        </span>
+      <div className="absolute -bottom-5 right-4 hidden rotate-[-3deg] items-center gap-2 rounded-[3px] border-2 border-primary bg-surface px-3 py-1.5 text-primary shadow-[3px_3px_0_rgba(0,90,156,0.14)] sm:flex">
+        <ShieldCheck className="h-4 w-4" />
+        <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em]">VIN vérifié</span>
       </div>
     </div>
   );

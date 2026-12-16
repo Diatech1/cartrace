@@ -52,13 +52,13 @@ export function Faq() {
         </Reveal>
 
         <Reveal delay={100}>
-          <div className="mt-10 divide-y divide-line rounded-3xl border border-line bg-surface px-6 sm:px-8">
+          <div className="mt-10 border-t border-line-strong">
             {QUESTIONS.map((item, index) => {
               const open = openIndex === index;
               const buttonId = `faq-button-${index}`;
               const panelId = `faq-panel-${index}`;
               return (
-                <div key={item.question} className="py-1">
+                <div key={item.question} className="border-b border-line-strong">
                   <h3>
                     <button
                       type="button"
@@ -66,12 +66,32 @@ export function Faq() {
                       aria-expanded={open}
                       aria-controls={panelId}
                       onClick={() => setOpenIndex(open ? null : index)}
-                      className="flex w-full items-center justify-between gap-4 py-5 text-left font-display text-base font-medium text-ink"
+                      className="group grid w-full grid-cols-[auto_1fr_auto] items-center gap-4 py-5 text-left sm:gap-6"
                     >
-                      {item.question}
-                      <ChevronDown
-                        className={`h-5 w-5 shrink-0 text-muted transition-transform duration-300 ${open ? 'rotate-180' : ''}`}
-                      />
+                      <span
+                        aria-hidden="true"
+                        className={`font-mono text-[11px] font-semibold ${open ? 'text-primary' : 'text-muted'}`}
+                      >
+                        {String(index + 1).padStart(2, '0')}
+                      </span>
+                      <span
+                        className={`font-display text-base font-medium transition-colors group-hover:text-primary ${
+                          open ? 'text-primary' : 'text-ink'
+                        }`}
+                      >
+                        {item.question}
+                      </span>
+                      <span
+                        className={`grid h-7 w-7 place-items-center rounded-[3px] border transition-colors ${
+                          open
+                            ? 'border-primary bg-primary text-paper'
+                            : 'border-line-strong bg-surface text-muted group-hover:border-ink group-hover:text-ink'
+                        }`}
+                      >
+                        <ChevronDown
+                          className={`h-4 w-4 transition-transform duration-300 ${open ? 'rotate-180' : ''}`}
+                        />
+                      </span>
                     </button>
                   </h3>
                   <div
@@ -79,9 +99,9 @@ export function Faq() {
                     role="region"
                     aria-labelledby={buttonId}
                     hidden={!open}
-                    className="pb-5 pr-8"
+                    className="pb-5 pr-8 sm:pl-[38px]"
                   >
-                    <p className="text-[15px] leading-relaxed text-muted">{item.answer}</p>
+                    <p className="border-l-2 border-primary/30 pl-4 text-[15px] leading-relaxed text-muted">{item.answer}</p>
                   </div>
                 </div>
               );

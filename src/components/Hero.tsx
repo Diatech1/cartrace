@@ -22,8 +22,8 @@ export function Hero() {
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
         <Reveal>
-          <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-primary">
-            <span className="h-1.5 w-1.5 rounded-full bg-primary-bright" aria-hidden="true" />
+          <p className="inline-flex items-center gap-2 rounded-[2px] border border-line-strong bg-surface px-3 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-primary">
+            <span className="h-1.5 w-1.5 rounded-[1px] bg-primary-bright" aria-hidden="true" />
             Rapport véhicule · Sénégal
           </p>
 
@@ -33,7 +33,7 @@ export function Hero() {
             Toute{' '}
             <span className="relative inline-block">
               <span className="relative z-10">l'histoire</span>
-              <span className="absolute inset-x-0 bottom-1.5 z-0 h-3 -rotate-1 rounded bg-accent" aria-hidden="true" />
+              <span className="absolute inset-x-0 bottom-1.5 z-0 h-3 -rotate-1 rounded-[2px] bg-accent" aria-hidden="true" />
             </span>{' '}
             du véhicule.
           </h1>
@@ -43,8 +43,14 @@ export function Hero() {
             qu'un acheteur au Sénégal doit savoir avant de payer.
           </p>
 
-          <div className="mt-8 rounded-2xl border border-line bg-surface p-5 shadow-card sm:p-6">
-            <VinForm onValid={(vin) => navigate(`/rapport/${vin}`)} />
+          <div className="mt-8 overflow-hidden rounded-[6px] border border-ink/15 bg-surface shadow-[5px_5px_0_rgba(0,90,156,0.12)]">
+            <div className="flex items-center justify-between gap-3 border-b border-line bg-paper px-5 py-2.5 font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">
+              <span>Dossier VIN · Décodage constructeur</span>
+              <span className="text-primary">Gratuit</span>
+            </div>
+            <div className="p-5 sm:p-6">
+              <VinForm onValid={(vin) => navigate(`/rapport/${vin}`)} />
+            </div>
           </div>
 
           <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
@@ -56,9 +62,12 @@ export function Hero() {
             ))}
           </ul>
 
-          <dl className="mt-10 grid max-w-lg grid-cols-3 gap-6 border-t border-line pt-6">
-            {STATS.map((stat) => (
-              <div key={stat.label}>
+          <dl className="mt-10 grid max-w-lg grid-cols-3 border-y border-line-strong">
+            {STATS.map((stat, index) => (
+              <div
+                key={stat.label}
+                className={`py-4 ${index > 0 ? 'border-l border-line pl-4 sm:pl-5' : 'pr-4'}`}
+              >
                 <dt className="sr-only">{stat.label}</dt>
                 <dd className="font-display text-2xl font-semibold tracking-tight text-ink">{stat.value}</dd>
                 <dd className="mt-1 text-xs text-muted sm:text-sm">{stat.label}</dd>

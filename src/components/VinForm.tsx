@@ -54,7 +54,7 @@ export function VinForm({ onValid, initialValue = '' }: VinFormProps) {
             maxLength={40}
             aria-invalid={error ? true : undefined}
             aria-describedby={`${hintId} ${errorId}`}
-            className={`w-full rounded-xl border bg-surface py-4 pl-12 pr-16 font-mono text-base uppercase tracking-[0.08em] text-ink transition-colors placeholder:font-sans placeholder:normal-case placeholder:tracking-normal placeholder:text-muted ${
+            className={`w-full rounded-[4px] border bg-surface py-4 pl-12 pr-16 font-mono text-base uppercase tracking-[0.08em] text-ink transition-colors placeholder:font-sans placeholder:normal-case placeholder:tracking-normal placeholder:text-muted ${
               error ? 'border-danger' : 'border-line-strong focus:border-primary'
             }`}
           />
@@ -65,7 +65,7 @@ export function VinForm({ onValid, initialValue = '' }: VinFormProps) {
 
         <button
           type="submit"
-          className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-ink px-6 py-4 text-sm font-semibold text-paper transition-colors hover:bg-primary"
+          className="inline-flex shrink-0 items-center justify-center gap-2 rounded-[4px] bg-ink px-6 py-4 text-sm font-semibold text-paper transition-colors hover:bg-primary"
         >
           Vérifier le VIN
           <ArrowRight className="h-4 w-4" />

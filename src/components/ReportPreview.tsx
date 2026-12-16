@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Reveal } from './Reveal';
 import { AlertTriangle, ArrowRight, Check } from './Icons';
+import { Stamp } from './Stamp';
 
 const BULLETS = [
   'Identité et spécifications décodées en direct depuis le VIN',
@@ -44,8 +45,8 @@ export function ReportPreview() {
           <ul className="mt-8 space-y-4">
             {BULLETS.map((bullet) => (
               <li key={bullet} className="flex items-start gap-3 text-[15px] leading-snug text-paper/90">
-                <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent/15 text-accent">
-                  <Check className="h-3 w-3" />
+                <span className="mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-[2px] border border-accent/40 bg-accent/10 text-accent">
+                  <Check className="h-2.5 w-2.5" />
                 </span>
                 {bullet}
               </li>
@@ -54,7 +55,7 @@ export function ReportPreview() {
 
           <Link
             to="/#verifier"
-            className="mt-9 inline-flex items-center gap-2 text-sm font-semibold text-accent transition-all hover:gap-3"
+            className="mt-9 inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.14em] text-accent transition-all hover:gap-3"
           >
             Vérifier un VIN gratuitement
             <ArrowRight className="h-4 w-4" />
@@ -62,60 +63,72 @@ export function ReportPreview() {
         </Reveal>
 
         <Reveal delay={120}>
-          <article className="rounded-3xl border border-white/10 bg-ink-soft p-6 shadow-2xl sm:p-7" aria-label="Aperçu du rapport véhicule">
-            <div className="flex flex-wrap items-start justify-between gap-3">
-              <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Rapport véhicule</p>
-                <h3 className="mt-1.5 font-display text-2xl font-semibold tracking-tight">Toyota Corolla 2018</h3>
-                <p className="mt-1 text-sm text-ink-muted">ZRE172L · Berline · 4 cyl. 1,8 L</p>
+          <article
+            className="overflow-hidden rounded-[6px] border border-white/12 bg-ink-soft shadow-[0_32px_64px_-32px_rgba(0,0,0,0.7)]"
+            aria-label="Aperçu du rapport véhicule"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 bg-white/[0.03] px-5 py-3.5 sm:px-6">
+              <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-ink-muted">
+                Rapport véhicule · ZRE172L
+              </p>
+              <Stamp tone="accent">Démo</Stamp>
+            </div>
+
+            <div className="blueprint-grid p-5 sm:p-6">
+              <h3 className="font-display text-2xl font-semibold tracking-tight">Toyota Corolla 2018</h3>
+              <p className="mt-1 font-mono text-[11px] text-ink-muted">ZRE172L · Berline · 4 cyl. 1,8 L</p>
+
+              <div className="mt-5 flex items-center justify-between gap-3 rounded-[4px] border border-white/12 bg-ink px-4 py-3">
+                <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-ink-muted">VIN</span>
+                <span className="truncate font-mono text-sm tracking-[0.12em] text-paper/90">2T1BURHE0JC123456</span>
               </div>
-              <span className="rounded-full border border-accent/25 bg-accent/10 px-2.5 py-1 text-[11px] font-semibold text-accent">Démo</span>
-            </div>
 
-            <div className="mt-5 rounded-xl bg-white/5 px-4 py-3 font-mono text-sm tracking-[0.08em] text-paper/90">
-              2T1BURHE0JC123456
-            </div>
+              <dl className="mt-4 grid grid-cols-2 gap-px overflow-hidden rounded-[4px] border border-white/10 bg-white/10 sm:grid-cols-3">
+                {SPEC_TILES.map((tile) => (
+                  <div key={tile.label} className="bg-ink-soft p-3.5">
+                    <dt className="font-mono text-[9px] font-semibold uppercase tracking-[0.14em] text-ink-muted">{tile.label}</dt>
+                    <dd className="mt-1 text-sm font-medium text-paper">{tile.value}</dd>
+                  </div>
+                ))}
+              </dl>
 
-            <dl className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
-              {SPEC_TILES.map((tile) => (
-                <div key={tile.label} className="rounded-xl bg-white/5 p-3.5">
-                  <dt className="text-[10px] font-semibold uppercase tracking-[0.14em] text-ink-muted">{tile.label}</dt>
-                  <dd className="mt-1 text-sm font-medium text-paper">{tile.value}</dd>
+              <div className="mt-4 flex items-center justify-between rounded-[4px] border border-amber-400/25 bg-amber-400/[0.08] px-4 py-3">
+                <div>
+                  <p className="text-sm font-semibold text-paper">Score de confiance</p>
+                  <p className="mt-0.5 font-mono text-[10px] uppercase tracking-[0.12em] text-ink-muted">Profil de démonstration</p>
                 </div>
-              ))}
-            </dl>
-
-            <div className="mt-4 flex items-center justify-between rounded-xl border border-amber-400/25 bg-amber-400/10 px-4 py-3">
-              <div>
-                <p className="text-sm font-semibold text-paper">Score de confiance</p>
-                <p className="text-[11px] text-ink-muted">Profil de démonstration</p>
+                <p className="font-display text-2xl font-semibold text-amber-300">
+                  73<span className="text-sm font-medium text-amber-300/70">/100</span>
+                </p>
               </div>
-              <p className="font-display text-2xl font-semibold text-amber-300">73<span className="text-sm font-medium text-amber-300/70">/100</span></p>
-            </div>
 
-            <ul className="mt-4 space-y-2.5">
-              {PREVIEW_ROWS.map((row) => (
-                <li key={row.label} className="flex items-center justify-between gap-3 rounded-lg border border-white/5 px-3.5 py-2.5 text-sm">
-                  <span className="text-paper/90">{row.label}</span>
-                  <span
-                    className={`flex items-center gap-1.5 text-xs font-medium ${
-                      row.status === 'ok' ? 'text-accent' : 'text-amber-300'
-                    }`}
+              <ul className="mt-2">
+                {PREVIEW_ROWS.map((row) => (
+                  <li
+                    key={row.label}
+                    className="flex items-center justify-between gap-3 border-b border-white/10 py-2.5 text-sm last:border-b-0 last:pb-0"
                   >
-                    {row.status === 'ok' ? (
-                      <Check className="h-3.5 w-3.5" />
-                    ) : (
-                      <AlertTriangle className="h-3.5 w-3.5" />
-                    )}
-                    {row.detail}
-                  </span>
-                </li>
-              ))}
-            </ul>
+                    <span className="text-paper/90">{row.label}</span>
+                    <span
+                      className={`flex items-center gap-1.5 text-right font-mono text-[11px] font-medium ${
+                        row.status === 'ok' ? 'text-accent' : 'text-amber-300'
+                      }`}
+                    >
+                      {row.status === 'ok' ? (
+                        <Check className="h-3.5 w-3.5 shrink-0" />
+                      ) : (
+                        <AlertTriangle className="h-3.5 w-3.5 shrink-0" />
+                      )}
+                      {row.detail}
+                    </span>
+                  </li>
+                ))}
+              </ul>
 
-            <p className="mt-4 text-[11px] leading-relaxed text-ink-muted">
-              Données constructeur : NHTSA vPIC. Contrôles et score simulés — marqués « Démo ».
-            </p>
+              <p className="mt-4 border-t border-white/10 pt-3 font-mono text-[10px] leading-relaxed text-ink-muted">
+                Données constructeur : NHTSA vPIC. Contrôles et score simulés — marqués « Démo ».
+              </p>
+            </div>
           </article>
         </Reveal>
       </div>

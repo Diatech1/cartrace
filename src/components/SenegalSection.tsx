@@ -40,39 +40,49 @@ export function SenegalSection() {
             ne mente pas. CarTrace vous aide à la lire.
           </p>
 
-          <div className="mt-8 rounded-2xl border border-line bg-paper p-5">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">Paiement mobile</p>
-            <ul className="mt-3 flex flex-wrap gap-2">
-              {PAYMENTS.map((payment) => (
-                <li
-                  key={payment}
-                  className="rounded-lg border border-line bg-surface px-3 py-1.5 text-sm font-medium text-ink"
-                >
-                  {payment}
-                </li>
-              ))}
-            </ul>
-            <p className="mt-3 text-xs leading-relaxed text-muted">
-              Paiement en ligne bientôt disponible — en attendant, la commande est assistée par WhatsApp ou e-mail.
-            </p>
+          <div className="mt-8 overflow-hidden rounded-[6px] border border-line-strong bg-paper">
+            <div className="flex items-center justify-between gap-3 border-b border-line-strong/70 px-5 py-3">
+              <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">Moyens de paiement</p>
+              <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-primary">Bientôt</span>
+            </div>
+            <div className="p-5">
+              <ul className="flex flex-wrap gap-2">
+                {PAYMENTS.map((payment) => (
+                  <li
+                    key={payment}
+                    className="rounded-[3px] border border-line-strong bg-surface px-2.5 py-1.5 font-mono text-xs font-medium text-ink"
+                  >
+                    {payment}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-3.5 text-xs leading-relaxed text-muted">
+                Paiement en ligne bientôt disponible — en attendant, la commande est assistée par WhatsApp ou e-mail.
+              </p>
+            </div>
           </div>
         </Reveal>
 
-        <ul className="grid gap-4 sm:grid-cols-2">
+        <ol className="border-t border-line-strong">
           {ITEMS.map((item, index) => (
-            <li key={item.title} className="h-full">
-              <Reveal delay={(index % 2) * 90} className="h-full">
-                <article className="flex h-full flex-col rounded-2xl border border-line bg-paper/60 p-6">
-                  <span className="grid h-11 w-11 place-items-center rounded-xl bg-surface text-primary shadow-sm">
-                    <item.icon className="h-5 w-5" />
-                  </span>
-                  <h3 className="mt-5 font-display text-base font-semibold tracking-tight text-ink">{item.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">{item.text}</p>
+            <li key={item.title}>
+              <Reveal delay={(index % 2) * 60}>
+                <article className="group grid grid-cols-[auto_1fr] gap-5 border-b border-line-strong py-6 sm:gap-6">
+                  <div className="flex w-12 flex-col items-start gap-3 sm:w-14">
+                    <span className="font-mono text-[11px] text-muted">{String(index + 1).padStart(2, '0')}</span>
+                    <span className="grid h-10 w-10 place-items-center rounded-[4px] border border-line-strong bg-paper text-primary transition-colors group-hover:border-primary group-hover:bg-primary group-hover:text-paper">
+                      <item.icon className="h-5 w-5" />
+                    </span>
+                  </div>
+                  <div className="pt-0.5">
+                    <h3 className="font-display text-base font-semibold tracking-tight text-ink sm:text-lg">{item.title}</h3>
+                    <p className="mt-1.5 max-w-lg text-sm leading-relaxed text-muted">{item.text}</p>
+                  </div>
                 </article>
               </Reveal>
             </li>
           ))}
-        </ul>
+        </ol>
       </div>
     </section>
   );

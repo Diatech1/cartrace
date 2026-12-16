@@ -12,6 +12,7 @@ import {
 import { buildDemoAssessment, scoreTone } from '../../lib/checks';
 import { FileText, Globe, Info, ShieldCheck } from '../Icons';
 import { ScoreRing } from '../ScoreRing';
+import { Stamp } from '../Stamp';
 import { StatusChip } from '../StatusChip';
 import { ReportActions } from './ReportActions';
 
@@ -22,10 +23,10 @@ interface ReportViewProps {
 
 function DataGrid({ rows }: { rows: SpecRow[] }) {
   return (
-    <dl className="grid gap-x-8 gap-y-5 sm:grid-cols-2 xl:grid-cols-3">
+    <dl className="grid gap-x-8 sm:grid-cols-2 xl:grid-cols-3">
       {rows.map((row) => (
-        <div key={row.label} className="min-w-0">
-          <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">{row.label}</dt>
+        <div key={row.label} className="min-w-0 border-b border-dashed border-line pb-3.5 pt-1">
+          <dt className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">{row.label}</dt>
           <dd className="mt-1 break-words text-[15px] font-medium text-ink">{row.value}</dd>
         </div>
       ))}
@@ -35,24 +36,32 @@ function DataGrid({ rows }: { rows: SpecRow[] }) {
 
 function SectionCard({
   id,
+  index,
   icon: Icon,
   title,
   children,
 }: {
   id: string;
+  index: string;
   icon: typeof FileText;
   title: string;
   children: ReactNode;
 }) {
   return (
-    <section aria-labelledby={id} className="print-clean rounded-3xl border border-line bg-surface p-6 shadow-card sm:p-7">
-      <h2 id={id} className="flex items-center gap-2.5 font-display text-lg font-semibold tracking-tight text-ink">
-        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-paper text-primary">
-          <Icon className="h-5 w-5" />
+    <section aria-labelledby={id} className="print-clean overflow-hidden rounded-[6px] border border-line-strong bg-surface">
+      <header className="flex items-center justify-between gap-3 border-b border-line bg-paper/70 px-5 py-3.5 sm:px-6">
+        <h2
+          id={id}
+          className="flex items-center gap-2.5 font-display text-base font-semibold tracking-tight text-ink sm:text-lg"
+        >
+          <Icon className="h-[18px] w-[18px] shrink-0 text-primary" />
+          {title}
+        </h2>
+        <span className="shrink-0 font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">
+          Section {index}
         </span>
-        {title}
-      </h2>
-      <div className="mt-5">{children}</div>
+      </header>
+      <div className="p-5 sm:p-6">{children}</div>
     </section>
   );
 }
@@ -72,15 +81,9 @@ export function ReportView({ report, source }: ReportViewProps) {
         <div>
           <div className="flex flex-wrap items-center gap-2">
             {source === 'live' ? (
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-ok-soft px-3 py-1 text-[11px] font-semibold text-primary">
-                <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
-                Décodage constructeur · NHTSA vPIC
-              </span>
+              <Stamp tone="primary">Décodage constructeur · NHTSA vPIC</Stamp>
             ) : (
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-soft px-3 py-1 text-[11px] font-semibold text-amber">
-                <span className="h-1.5 w-1.5 rounded-full bg-amber" aria-hidden="true" />
-                Rapport de démonstration · hors ligne
-              </span>
+              <Stamp tone="amber">Rapport de démonstration · hors ligne</Stamp>
             )}
           </div>
 
@@ -89,8 +92,8 @@ export function ReportView({ report, source }: ReportViewProps) {
           </h1>
           {subtitle && <p className="mt-2 text-base text-muted">{subtitle}</p>}
 
-          <p className="mt-4 inline-flex items-center gap-2 rounded-xl border border-line bg-surface px-3.5 py-2">
-            <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">VIN</span>
+          <p className="mt-4 inline-flex items-center gap-2.5 rounded-[4px] border border-line-strong bg-surface px-3.5 py-2">
+            <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">VIN</span>
             <span className="font-mono text-sm tracking-[0.08em] text-ink">{report.vin}</span>
           </p>
         </div>
@@ -100,7 +103,7 @@ export function ReportView({ report, source }: ReportViewProps) {
 
       <div className="mt-10 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
         <div className="space-y-6">
-          <SectionCard id="identite" icon={FileText} title="Identité & spécifications">
+          <SectionCard id="identite" index="01" icon={FileText} title="Identité & spécifications">
             {specRows.length > 0 ? (
               <DataGrid rows={specRows} />
             ) : (
@@ -108,7 +111,7 @@ export function ReportView({ report, source }: ReportViewProps) {
             )}
           </SectionCard>
 
-          <SectionCard id="securite" icon={ShieldCheck} title="Sécurité & équipements">
+          <SectionCard id="securite" index="02" icon={ShieldCheck} title="Sécurité & équipements">
             {safetyRows.length > 0 ? (
               <DataGrid rows={safetyRows} />
             ) : (
@@ -118,7 +121,7 @@ export function ReportView({ report, source }: ReportViewProps) {
             )}
           </SectionCard>
 
-          <SectionCard id="origine" icon={Globe} title="Origine & assemblage">
+          <SectionCard id="origine" index="03" icon={Globe} title="Origine & assemblage">
             {originRows.length > 0 ? (
               <DataGrid rows={originRows} />
             ) : (
@@ -136,73 +139,84 @@ export function ReportView({ report, source }: ReportViewProps) {
         <aside className="space-y-4 lg:sticky lg:top-24">
           <section
             aria-labelledby="controles-title"
-            className="rounded-3xl bg-ink p-6 text-paper shadow-lift"
+            className="overflow-hidden rounded-[6px] bg-ink text-paper shadow-[0_24px_48px_-30px_rgba(10,26,47,0.6)]"
           >
-            <div className="flex items-center justify-between gap-3">
-              <h2 id="controles-title" className="font-display text-base font-semibold tracking-tight">
+            <div className="flex items-center justify-between gap-3 border-b border-white/10 bg-white/[0.03] px-5 py-3.5">
+              <h2 id="controles-title" className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-paper">
                 Contrôles CarTrace
               </h2>
-              <span className="rounded-full border border-accent/25 bg-accent/10 px-2.5 py-1 text-[10px] font-semibold text-accent">
-                Démo
-              </span>
+              <Stamp tone="accent">Démo</Stamp>
             </div>
 
-            <div className="mt-5 flex items-center gap-4">
-              <ScoreRing score={assessment.score} variant="dark" tone={tone} size={88} />
-              <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted">
-                  Score de confiance
-                </p>
-                <p className="mt-1 text-xs leading-relaxed text-ink-muted">
-                  Synthèse simulée du dossier pour cette démonstration.
-                </p>
+            <div className="blueprint-grid p-5">
+              <div className="flex items-center gap-4 border-b border-white/10 pb-5">
+                <ScoreRing score={assessment.score} variant="dark" tone={tone} size={88} />
+                <div>
+                  <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-ink-muted">
+                    Score de confiance
+                  </p>
+                  <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
+                    Synthèse simulée du dossier pour cette démonstration.
+                  </p>
+                </div>
               </div>
+
+              <ul>
+                {assessment.checks.map((check) => (
+                  <li
+                    key={check.id}
+                    className="flex items-start justify-between gap-3 border-b border-white/10 py-3 last:border-b-0"
+                  >
+                    <div className="min-w-0">
+                      <p className="text-sm font-medium text-paper">{check.label}</p>
+                      <p className="mt-0.5 text-xs text-ink-muted">{check.detail}</p>
+                    </div>
+                    <StatusChip status={check.status} variant="dark" />
+                  </li>
+                ))}
+              </ul>
+
+              <p className="mt-2 rounded-[4px] border border-dashed border-white/15 bg-white/[0.03] p-3 text-[11px] leading-relaxed text-ink-muted">
+                Les contrôles ci-dessus sont simulés à titre de démonstration : CarTrace n'accède pas encore aux
+                registres d'assurance, de gage ou de douane.
+              </p>
             </div>
-
-            <ul className="mt-5 space-y-3">
-              {assessment.checks.map((check) => (
-                <li key={check.id} className="flex items-start justify-between gap-3 border-t border-white/10 pt-3">
-                  <div className="min-w-0">
-                    <p className="text-sm font-medium text-paper">{check.label}</p>
-                    <p className="mt-0.5 text-xs text-ink-muted">{check.detail}</p>
-                  </div>
-                  <StatusChip status={check.status} variant="dark" />
-                </li>
-              ))}
-            </ul>
-
-            <p className="mt-4 rounded-xl bg-white/5 p-3 text-[11px] leading-relaxed text-ink-muted">
-              Les contrôles ci-dessus sont simulés à titre de démonstration : CarTrace n'accède pas encore aux
-              registres d'assurance, de gage ou de douane.
-            </p>
           </section>
 
-          <div className="no-print rounded-2xl border border-line bg-surface p-5">
-            <p className="text-sm font-semibold text-ink">Un doute sur ce véhicule ?</p>
-            <p className="mt-1.5 text-xs leading-relaxed text-muted">
-              Le rapport complet ajoute l'historique, le kilométrage et l'import.
-            </p>
-            <Link
-              to="/#tarifs"
-              className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-ink px-4 py-3 text-sm font-semibold text-paper transition-colors hover:bg-primary"
-            >
-              Voir le rapport complet
-            </Link>
+          <div className="no-print overflow-hidden rounded-[6px] border border-line-strong bg-surface">
+            <div className="border-b border-line bg-paper/70 px-5 py-2.5 font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">
+              Étape suivante
+            </div>
+            <div className="p-5">
+              <p className="font-display text-sm font-semibold text-ink">Un doute sur ce véhicule ?</p>
+              <p className="mt-1.5 text-xs leading-relaxed text-muted">
+                Le rapport complet ajoute l'historique, le kilométrage et l'import.
+              </p>
+              <Link
+                to="/#tarifs"
+                className="mt-4 inline-flex w-full items-center justify-center rounded-[4px] bg-ink px-4 py-3 text-sm font-semibold text-paper transition-colors hover:bg-primary"
+              >
+                Voir le rapport complet
+              </Link>
+            </div>
           </div>
         </aside>
       </div>
 
-      <div className="no-print mt-10 flex flex-col items-start justify-between gap-4 rounded-3xl border border-line bg-surface p-6 sm:flex-row sm:items-center sm:p-8">
-        <div>
-          <h2 className="font-display text-xl font-semibold tracking-tight text-ink">Vérifier un autre véhicule</h2>
-          <p className="mt-1.5 text-sm text-muted">Le décodage constructeur est gratuit et immédiat.</p>
+      <div className="no-print mt-10 overflow-hidden rounded-[6px] bg-ink text-paper sm:flex sm:items-center sm:justify-between">
+        <div className="px-6 py-6 sm:py-7">
+          <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-accent">Nouveau contrôle</p>
+          <h2 className="mt-2 font-display text-xl font-semibold tracking-tight">Vérifier un autre véhicule</h2>
+          <p className="mt-1.5 text-sm text-ink-muted">Le décodage constructeur est gratuit et immédiat.</p>
         </div>
-        <Link
-          to="/#verifier"
-          className="inline-flex shrink-0 items-center justify-center rounded-xl bg-ink px-5 py-3 text-sm font-semibold text-paper transition-colors hover:bg-primary"
-        >
-          Saisir un autre VIN
-        </Link>
+        <div className="px-6 pb-6 sm:py-7 sm:pr-7">
+          <Link
+            to="/#verifier"
+            className="inline-flex shrink-0 items-center justify-center rounded-[4px] bg-accent px-5 py-3 text-sm font-semibold text-ink transition-colors hover:bg-accent-soft"
+          >
+            Saisir un autre VIN
+          </Link>
+        </div>
       </div>
     </div>
   );

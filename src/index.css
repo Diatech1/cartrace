@@ -82,6 +82,13 @@
   background-size: 22px 22px;
 }
 
+@utility blueprint-grid {
+  background-image:
+    linear-gradient(rgba(242, 248, 251, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242, 248, 251, 0.045) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(16px);

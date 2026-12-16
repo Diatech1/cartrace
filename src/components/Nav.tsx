@@ -44,13 +44,13 @@ export function Nav() {
         <div className="flex items-center gap-2">
           <Link
             to="/#verifier"
-            className="hidden rounded-full bg-ink px-4 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-primary sm:inline-flex"
+            className="hidden rounded-[4px] bg-ink px-4 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-primary sm:inline-flex"
           >
             Vérifier un VIN
           </Link>
           <button
             type="button"
-            className="grid h-11 w-11 place-items-center rounded-full border border-line bg-surface text-ink md:hidden"
+            className="grid h-11 w-11 place-items-center rounded-[4px] border border-line-strong bg-surface text-ink md:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? 'Fermer le menu' : 'Ouvrir le menu'}
@@ -69,7 +69,7 @@ export function Nav() {
                 <Link
                   to={link.to}
                   onClick={() => setOpen(false)}
-                  className="block rounded-xl px-3 py-3 text-[15px] font-medium text-ink hover:bg-surface"
+                  className="block rounded-[4px] px-3 py-3 text-[15px] font-medium text-ink hover:bg-surface"
                 >
                   {link.label}
                 </Link>
@@ -79,7 +79,7 @@ export function Nav() {
               <Link
                 to="/#verifier"
                 onClick={() => setOpen(false)}
-                className="block rounded-xl bg-ink px-4 py-3 text-center text-sm font-medium text-paper"
+                className="block rounded-[4px] bg-ink px-4 py-3 text-center text-sm font-medium text-paper"
               >
                 Vérifier un VIN
               </Link>

@@ -19,14 +19,14 @@ export function FinalCta() {
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link
             to="/#verifier"
-            className="inline-flex items-center gap-2 rounded-xl bg-accent px-6 py-3.5 text-sm font-semibold text-ink transition-colors hover:bg-white"
+            className="inline-flex items-center gap-2 rounded-[4px] bg-accent px-6 py-3.5 text-sm font-semibold text-ink shadow-[4px_4px_0_rgba(10,26,47,0.35)] transition-colors hover:bg-white"
           >
             Vérifier un VIN gratuitement
             <ArrowRight className="h-4 w-4" />
           </Link>
           <Link
             to="/#tarifs"
-            className="inline-flex items-center rounded-xl px-5 py-3.5 text-sm font-semibold text-paper underline-offset-4 transition-colors hover:underline"
+            className="inline-flex items-center rounded-[4px] px-5 py-3.5 text-sm font-semibold text-paper underline-offset-4 transition-colors hover:underline"
           >
             Voir les tarifs
           </Link>

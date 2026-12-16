@@ -1,0 +1,92 @@
+import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { Logo } from './Logo';
+import { Menu, X } from './Icons';
+
+const LINKS = [
+  { to: '/#comment', label: 'Comment ça marche' },
+  { to: '/#verifications', label: 'Vérifications' },
+  { to: '/#tarifs', label: 'Tarifs' },
+  { to: '/#faq', label: 'FAQ' },
+];
+
+export function Nav() {
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open]);
+
+  return (
+    <header className="no-print sticky top-0 z-50 border-b border-line/80 bg-paper/85 backdrop-blur-md">
+      <div className="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-5">
+        <Link to="/" aria-label="CarTrace — accueil" onClick={() => setOpen(false)}>
+          <Logo />
+        </Link>
+
+        <nav aria-label="Navigation principale" className="hidden items-center gap-8 md:flex">
+          {LINKS.map((link) => (
+            <Link
+              key={link.to}
+              to={link.to}
+              className="text-sm font-medium text-muted transition-colors hover:text-ink"
+            >
+              {link.label}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-2">
+          <Link
+            to="/#verifier"
+            className="hidden rounded-full bg-ink px-4 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-primary sm:inline-flex"
+          >
+            Vérifier un VIN
+          </Link>
+          <button
+            type="button"
+            className="grid h-11 w-11 place-items-center rounded-full border border-line bg-surface text-ink md:hidden"
+            aria-expanded={open}
+            aria-controls="mobile-nav"
+            aria-label={open ? 'Fermer le menu' : 'Ouvrir le menu'}
+            onClick={() => setOpen((value) => !value)}
+          >
+            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
+      </div>
+
+      {open && (
+        <nav id="mobile-nav" aria-label="Navigation mobile" className="border-t border-line bg-paper px-5 py-4 md:hidden">
+          <ul className="flex flex-col gap-1">
+            {LINKS.map((link) => (
+              <li key={link.to}>
+                <Link
+                  to={link.to}
+                  onClick={() => setOpen(false)}
+                  className="block rounded-xl px-3 py-3 text-[15px] font-medium text-ink hover:bg-surface"
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+            <li className="mt-2">
+              <Link
+                to="/#verifier"
+                onClick={() => setOpen(false)}
+                className="block rounded-xl bg-ink px-4 py-3 text-center text-sm font-medium text-paper"
+              >
+                Vérifier un VIN
+              </Link>
+            </li>
+          </ul>
+        </nav>
+      )}
+    </header>
+  );
+}

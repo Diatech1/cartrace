@@ -1,0 +1,120 @@
+import { Reveal } from './Reveal';
+import {
+  AlertTriangle,
+  Gauge,
+  Globe,
+  Landmark,
+  RotateCcw,
+  ScanLine,
+  Search,
+  ShieldCheck,
+} from './Icons';
+
+const CHECKS = [
+  {
+    icon: ScanLine,
+    title: 'Identité constructeur',
+    text: 'Marque, modèle, année, motorisation et pays d’assemblage décodés depuis le VIN.',
+    tier: 'Gratuit',
+  },
+  {
+    icon: AlertTriangle,
+    title: 'Historique sinistres',
+    text: 'Accidents déclarés, dommages majeurs et réparations signalées.',
+    tier: 'Complet',
+  },
+  {
+    icon: Gauge,
+    title: 'Kilométrage',
+    text: 'Cohérence du compteur et relevés aux passages techniques.',
+    tier: 'Complet',
+  },
+  {
+    icon: Search,
+    title: 'Vol & recherche',
+    text: 'Déclarations de vol et saisies en cours.',
+    tier: 'Complet',
+  },
+  {
+    icon: Landmark,
+    title: 'Gage & crédit',
+    text: 'Hypothèques, gages et oppositions enregistrés sur le véhicule.',
+    tier: 'Complet',
+  },
+  {
+    icon: Globe,
+    title: 'Import & douane',
+    text: 'Entrée sur le territoire, déclaration en douane et mise en circulation.',
+    tier: 'Complet',
+  },
+  {
+    icon: RotateCcw,
+    title: 'Rappels constructeur',
+    text: 'Campagnes de rappel en cours pour ce modèle précis.',
+    tier: 'Complet',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Équipements & sécurité',
+    text: 'ABS, ESC, airbags, ceintures et classe du véhicule.',
+    tier: 'Gratuit',
+  },
+];
+
+export function ChecksGrid() {
+  return (
+    <section id="verifications" className="py-20 sm:py-24">
+      <div className="mx-auto max-w-6xl px-5">
+        <Reveal className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div className="max-w-2xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Vérifications</p>
+            <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+              Ce que le rapport révèle.
+            </h2>
+            <p className="mt-4 text-base leading-relaxed text-muted">
+              Huit points de contrôle pensés pour un achat d’occasion au Sénégal. Le décodage constructeur
+              est inclus gratuitement ; les contrôles approfondis arrivent avec le rapport complet.
+            </p>
+          </div>
+          <div className="flex shrink-0 items-center gap-2 text-xs text-muted">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1.5">
+              <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
+              2 inclus gratuitement
+            </span>
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1.5">
+              <span className="h-1.5 w-1.5 rounded-full bg-ink" aria-hidden="true" />
+              6 dans le rapport complet
+            </span>
+          </div>
+        </Reveal>
+
+        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {CHECKS.map((check, index) => (
+            <li key={check.title} className="h-full">
+              <Reveal delay={(index % 4) * 70} className="h-full">
+                <article className="group flex h-full flex-col rounded-2xl border border-line bg-surface p-6 transition duration-300 hover:-translate-y-0.5 hover:border-line-strong hover:shadow-card">
+                  <div className="flex items-start justify-between gap-3">
+                    <span className="grid h-11 w-11 place-items-center rounded-xl bg-paper text-primary transition-colors group-hover:bg-ink group-hover:text-lime">
+                      <check.icon className="h-5 w-5" />
+                    </span>
+                    <span
+                      className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${
+                        check.tier === 'Gratuit'
+                          ? 'bg-ok-soft text-primary'
+                          : 'bg-ink text-paper'
+                      }`}
+                    >
+                      {check.tier}
+                    </span>
+                  </div>
+                  <h3 className="mt-5 font-display text-base font-semibold tracking-tight text-ink">{check.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted">{check.text}</p>
+                </article>
+              </Reveal>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}

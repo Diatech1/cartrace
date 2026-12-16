@@ -32,7 +32,7 @@ export function ReportPreview() {
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-[0.85fr_1.15fr]">
         <Reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-lime">Aperçu du rapport</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Aperçu du rapport</p>
           <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl">
             Un rapport lisible, pas un pavé.
           </h2>
@@ -44,7 +44,7 @@ export function ReportPreview() {
           <ul className="mt-8 space-y-4">
             {BULLETS.map((bullet) => (
               <li key={bullet} className="flex items-start gap-3 text-[15px] leading-snug text-paper/90">
-                <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-lime/15 text-lime">
+                <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-accent/15 text-accent">
                   <Check className="h-3 w-3" />
                 </span>
                 {bullet}
@@ -54,7 +54,7 @@ export function ReportPreview() {
 
           <Link
             to="/#verifier"
-            className="mt-9 inline-flex items-center gap-2 text-sm font-semibold text-lime transition-all hover:gap-3"
+            className="mt-9 inline-flex items-center gap-2 text-sm font-semibold text-accent transition-all hover:gap-3"
           >
             Vérifier un VIN gratuitement
             <ArrowRight className="h-4 w-4" />
@@ -69,7 +69,7 @@ export function ReportPreview() {
                 <h3 className="mt-1.5 font-display text-2xl font-semibold tracking-tight">Toyota Corolla 2018</h3>
                 <p className="mt-1 text-sm text-ink-muted">ZRE172L · Berline · 4 cyl. 1,8 L</p>
               </div>
-              <span className="rounded-full border border-lime/25 bg-lime/10 px-2.5 py-1 text-[11px] font-semibold text-lime">Démo</span>
+              <span className="rounded-full border border-accent/25 bg-accent/10 px-2.5 py-1 text-[11px] font-semibold text-accent">Démo</span>
             </div>
 
             <div className="mt-5 rounded-xl bg-white/5 px-4 py-3 font-mono text-sm tracking-[0.08em] text-paper/90">
@@ -99,7 +99,7 @@ export function ReportPreview() {
                   <span className="text-paper/90">{row.label}</span>
                   <span
                     className={`flex items-center gap-1.5 text-xs font-medium ${
-                      row.status === 'ok' ? 'text-lime' : 'text-amber-300'
+                      row.status === 'ok' ? 'text-accent' : 'text-amber-300'
                     }`}
                   >
                     {row.status === 'ok' ? (

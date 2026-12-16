@@ -8,8 +8,8 @@ interface ScoreRingProps {
   tone?: ScoreTone;
 }
 
-const LIGHT_TONE: Record<ScoreTone, string> = { ok: '#0B6B4F', warn: '#B45309', danger: '#B91C1C' };
-const DARK_TONE: Record<ScoreTone, string> = { ok: '#C8F169', warn: '#FCD34D', danger: '#FCA5A5' };
+const LIGHT_TONE: Record<ScoreTone, string> = { ok: '#005A9C', warn: '#B45309', danger: '#B91C1C' };
+const DARK_TONE: Record<ScoreTone, string> = { ok: '#60C1E5', warn: '#FCD34D', danger: '#FCA5A5' };
 
 export function ScoreRing({ score, size = 92, stroke = 8, variant = 'light', tone }: ScoreRingProps) {
   const clamped = Math.max(0, Math.min(100, score));
@@ -19,8 +19,8 @@ export function ScoreRing({ score, size = 92, stroke = 8, variant = 'light', ton
   const offset = circumference * (1 - clamped / 100);
   const resolvedTone: ScoreTone = tone ?? (clamped >= 80 ? 'ok' : clamped >= 65 ? 'warn' : 'danger');
   const color = variant === 'dark' ? DARK_TONE[resolvedTone] : LIGHT_TONE[resolvedTone];
-  const track = variant === 'dark' ? 'rgba(247,244,236,0.16)' : '#E3DDCF';
-  const textFill = variant === 'dark' ? '#F7F4EC' : '#0A0F1C';
+  const track = variant === 'dark' ? 'rgba(242,248,251,0.16)' : '#D8E7F0';
+  const textFill = variant === 'dark' ? '#F2F8FB' : '#0A1A2F';
 
   return (
     <svg

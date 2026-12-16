@@ -11,7 +11,7 @@ const PREVIEW_CHECKS = [
 export function SampleReportCard() {
   return (
     <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-      <div className="absolute inset-x-6 -bottom-4 top-8 -z-10 rotate-2 rounded-[2rem] border border-line bg-lime/70" aria-hidden="true" />
+      <div className="absolute inset-x-6 -bottom-4 top-8 -z-10 rotate-2 rounded-[2rem] border border-line bg-accent/70" aria-hidden="true" />
       <div className="absolute inset-x-8 -bottom-7 top-14 -z-20 -rotate-1 rounded-[2rem] border border-line bg-paper-deep" aria-hidden="true" />
 
       <article className="relative rounded-[1.75rem] border border-line bg-surface p-6 shadow-lift sm:p-7" aria-label="Aperçu d'un rapport d'exemple">
@@ -21,7 +21,7 @@ export function SampleReportCard() {
         </div>
 
         <div className="mt-5 flex items-start gap-4">
-          <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-ink text-lime">
+          <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-ink text-accent">
             <Car className="h-6 w-6" />
           </span>
           <div>
@@ -70,7 +70,7 @@ export function SampleReportCard() {
       </article>
 
       <div className="absolute -bottom-12 left-1/2 hidden -translate-x-1/2 items-center gap-2.5 whitespace-nowrap rounded-2xl bg-ink px-4 py-3 text-paper shadow-lift sm:flex">
-        <svg viewBox="0 0 24 24" className="h-5 w-5 text-lime" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className="h-5 w-5 text-accent" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z" />
           <path d="M9 12l2 2 4-4" />
         </svg>

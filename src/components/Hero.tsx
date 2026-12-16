@@ -18,7 +18,7 @@ export function Hero() {
   return (
     <section id="verifier" className="relative overflow-hidden pb-20 pt-10 sm:pt-16 lg:pb-28 lg:pt-20">
       <div className="dot-grid pointer-events-none absolute -right-24 -top-24 hidden h-[420px] w-[520px] opacity-60 [mask-image:radial-gradient(ellipse_at_center,black_35%,transparent_75%)] md:block" aria-hidden="true" />
-      <div className="pointer-events-none absolute -left-40 top-40 h-96 w-96 rounded-full bg-lime/25 blur-3xl" aria-hidden="true" />
+      <div className="pointer-events-none absolute -left-40 top-40 h-96 w-96 rounded-full bg-accent/25 blur-3xl" aria-hidden="true" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
         <Reveal>
@@ -33,7 +33,7 @@ export function Hero() {
             Toute{' '}
             <span className="relative inline-block">
               <span className="relative z-10">l'histoire</span>
-              <span className="absolute inset-x-0 bottom-1.5 z-0 h-3 -rotate-1 rounded bg-lime" aria-hidden="true" />
+              <span className="absolute inset-x-0 bottom-1.5 z-0 h-3 -rotate-1 rounded bg-accent" aria-hidden="true" />
             </span>{' '}
             du véhicule.
           </h1>

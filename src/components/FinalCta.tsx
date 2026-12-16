@@ -5,11 +5,11 @@ export function FinalCta() {
   return (
     <section className="relative overflow-hidden bg-primary-deep py-16 text-paper sm:py-20">
       <div className="dot-grid-light pointer-events-none absolute inset-0 opacity-40" aria-hidden="true" />
-      <div className="pointer-events-none absolute -left-20 -top-24 h-72 w-72 rounded-full border border-lime/20" aria-hidden="true" />
-      <div className="pointer-events-none absolute -left-10 -top-14 h-72 w-72 rounded-full border border-lime/10" aria-hidden="true" />
+      <div className="pointer-events-none absolute -left-20 -top-24 h-72 w-72 rounded-full border border-accent/20" aria-hidden="true" />
+      <div className="pointer-events-none absolute -left-10 -top-14 h-72 w-72 rounded-full border border-accent/10" aria-hidden="true" />
 
       <div className="relative mx-auto max-w-3xl px-5 text-center">
-        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-lime">Prêt à vérifier ?</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Prêt à vérifier ?</p>
         <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl">
           Ne signez pas avant d'avoir lu le VIN.
         </h2>
@@ -19,7 +19,7 @@ export function FinalCta() {
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link
             to="/#verifier"
-            className="inline-flex items-center gap-2 rounded-xl bg-lime px-6 py-3.5 text-sm font-semibold text-ink transition-colors hover:bg-white"
+            className="inline-flex items-center gap-2 rounded-xl bg-accent px-6 py-3.5 text-sm font-semibold text-ink transition-colors hover:bg-white"
           >
             Vérifier un VIN gratuitement
             <ArrowRight className="h-4 w-4" />

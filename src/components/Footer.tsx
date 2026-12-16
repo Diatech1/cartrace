@@ -28,7 +28,7 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm">
               {SERVICE_LINKS.map((link) => (
                 <li key={link.to}>
-                  <Link to={link.to} className="text-paper/85 transition-colors hover:text-lime">
+                  <Link to={link.to} className="text-paper/85 transition-colors hover:text-accent">
                     {link.label}
                   </Link>
                 </li>
@@ -41,7 +41,7 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm text-paper/85">
               <li>Dakar, Sénégal</li>
               <li>
-                <a href="mailto:contact@cartrace.sn" className="transition-colors hover:text-lime">
+                <a href="mailto:contact@cartrace.sn" className="transition-colors hover:text-accent">
                   contact@cartrace.sn
                 </a>
               </li>

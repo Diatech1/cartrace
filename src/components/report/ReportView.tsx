@@ -142,7 +142,7 @@ export function ReportView({ report, source }: ReportViewProps) {
               <h2 id="controles-title" className="font-display text-base font-semibold tracking-tight">
                 Contrôles CarTrace
               </h2>
-              <span className="rounded-full border border-lime/25 bg-lime/10 px-2.5 py-1 text-[10px] font-semibold text-lime">
+              <span className="rounded-full border border-accent/25 bg-accent/10 px-2.5 py-1 text-[10px] font-semibold text-accent">
                 Démo
               </span>
             </div>

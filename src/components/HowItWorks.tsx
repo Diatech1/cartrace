@@ -42,7 +42,7 @@ export function HowItWorks() {
               <Reveal delay={index * 100} className="h-full">
                 <article className="relative flex h-full flex-col rounded-2xl border border-line bg-paper/60 p-7">
                   <div className="flex items-center justify-between">
-                    <span className="grid h-11 w-11 place-items-center rounded-xl bg-ink text-lime">
+                    <span className="grid h-11 w-11 place-items-center rounded-xl bg-ink text-accent">
                       <step.icon className="h-5 w-5" />
                     </span>
                     <span className="font-mono text-xs text-muted">{step.number}</span>

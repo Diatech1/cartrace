@@ -69,7 +69,7 @@ export function Pricing() {
             Le décodage constructeur reste gratuit. Vous ne payez que pour les contrôles approfondis.
           </p>
           <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3.5 py-1.5 text-xs font-medium text-muted">
-            <span className="h-1.5 w-1.5 rounded-full bg-lime" aria-hidden="true" />
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
             Tarifs de lancement
           </p>
         </Reveal>
@@ -85,12 +85,12 @@ export function Pricing() {
                 }`}
               >
                 {plan.featured && (
-                  <span className="absolute right-6 top-6 rounded-full bg-lime px-2.5 py-1 text-[11px] font-semibold text-ink">
+                  <span className="absolute right-6 top-6 rounded-full bg-accent px-2.5 py-1 text-[11px] font-semibold text-ink">
                     Le plus choisi
                   </span>
                 )}
 
-                <h3 className={`font-display text-base font-semibold ${plan.featured ? 'text-lime' : 'text-primary'}`}>
+                <h3 className={`font-display text-base font-semibold ${plan.featured ? 'text-accent' : 'text-primary'}`}>
                   {plan.name}
                 </h3>
 
@@ -110,7 +110,7 @@ export function Pricing() {
                     <li key={feature} className="flex items-start gap-2.5 text-sm">
                       <span
                         className={`mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full ${
-                          plan.featured ? 'bg-lime/15 text-lime' : 'bg-ok-soft text-primary'
+                          plan.featured ? 'bg-accent/15 text-accent' : 'bg-ok-soft text-primary'
                         }`}
                       >
                         <Check className="h-2.5 w-2.5" />
@@ -124,7 +124,7 @@ export function Pricing() {
                   <button
                     type="button"
                     onClick={() => setNote(DEMO_NOTE)}
-                    className="mt-8 inline-flex w-full items-center justify-center rounded-xl bg-lime px-5 py-3.5 text-sm font-semibold text-ink transition-colors hover:bg-white"
+                    className="mt-8 inline-flex w-full items-center justify-center rounded-xl bg-accent px-5 py-3.5 text-sm font-semibold text-ink transition-colors hover:bg-white"
                   >
                     {plan.cta}
                   </button>

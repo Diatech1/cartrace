@@ -94,7 +94,7 @@ export function ChecksGrid() {
               <Reveal delay={(index % 4) * 70} className="h-full">
                 <article className="group flex h-full flex-col rounded-2xl border border-line bg-surface p-6 transition duration-300 hover:-translate-y-0.5 hover:border-line-strong hover:shadow-card">
                   <div className="flex items-start justify-between gap-3">
-                    <span className="grid h-11 w-11 place-items-center rounded-xl bg-paper text-primary transition-colors group-hover:bg-ink group-hover:text-lime">
+                    <span className="grid h-11 w-11 place-items-center rounded-xl bg-paper text-primary transition-colors group-hover:bg-ink group-hover:text-accent">
                       <check.icon className="h-5 w-5" />
                     </span>
                     <span

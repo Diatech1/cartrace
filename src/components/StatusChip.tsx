@@ -5,7 +5,7 @@ const META: Record<
   CheckStatus,
   { label: string; icon: typeof Check; light: string; dark: string }
 > = {
-  ok: { label: 'OK', icon: Check, light: 'bg-ok-soft text-primary', dark: 'bg-lime/15 text-lime' },
+  ok: { label: 'OK', icon: Check, light: 'bg-ok-soft text-primary', dark: 'bg-accent/15 text-accent' },
   warn: { label: 'À vérifier', icon: AlertTriangle, light: 'bg-amber-soft text-amber', dark: 'bg-amber-400/15 text-amber-300' },
   danger: { label: 'Alerte', icon: AlertCircle, light: 'bg-danger-soft text-danger', dark: 'bg-red-500/15 text-red-300' },
   neutral: { label: 'Non vérifié', icon: Minus, light: 'bg-paper-deep text-muted', dark: 'bg-white/10 text-ink-muted' },

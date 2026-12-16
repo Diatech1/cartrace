@@ -5,12 +5,12 @@
   "incomplete": [
    {
     "target": "text",
-    "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#0A0F1C\" style=\"font-family: &quo",
+    "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#0A1A2F\" style=\"font-family: &quo",
     "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
    },
    {
-    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].uppercase.text-lime",
-    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-lime\">Aperçu du rapport</p>",
+    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].uppercase.text-accent",
+    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-accent\">Aperçu du rapport</p>",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
@@ -45,12 +45,12 @@
    },
    {
     "target": ".mt-9",
-    "html": "<a class=\"mt-9 inline-flex items-center gap-2 text-sm font-semibold text-lime transition-all hover:gap-3\" href",
+    "html": "<a class=\"mt-9 inline-flex items-center gap-2 text-sm font-semibold text-accent transition-all hover:gap-3\" hr",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
-    "target": ".max-w-3xl.text-center.px-5 > .tracking-\\[0\\.18em\\].uppercase.text-lime",
-    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-lime\">Prêt à vérifier ?</p>",
+    "target": ".max-w-3xl.text-center.px-5 > .tracking-\\[0\\.18em\\].uppercase.text-accent",
+    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-accent\">Prêt à vérifier ?</p>",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
@@ -91,12 +91,12 @@
    },
    {
     "target": "text",
-    "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#0A0F1C\" style=\"font-family: &quo",
+    "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#0A1A2F\" style=\"font-family: &quo",
     "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
    },
    {
-    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].uppercase.text-lime",
-    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-lime\">Aperçu du rapport</p>",
+    "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].uppercase.text-accent",
+    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-accent\">Aperçu du rapport</p>",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
@@ -131,12 +131,12 @@
    },
    {
     "target": ".mt-9",
-    "html": "<a class=\"mt-9 inline-flex items-center gap-2 text-sm font-semibold text-lime transition-all hover:gap-3\" href",
+    "html": "<a class=\"mt-9 inline-flex items-center gap-2 text-sm font-semibold text-accent transition-all hover:gap-3\" hr",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
-    "target": ".max-w-3xl.text-center.px-5 > .tracking-\\[0\\.18em\\].uppercase.text-lime",
-    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-lime\">Prêt à vérifier ?</p>",
+    "target": ".max-w-3xl.text-center.px-5 > .tracking-\\[0\\.18em\\].uppercase.text-accent",
+    "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-accent\">Prêt à vérifier ?</p>",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"
    },
    {
@@ -162,7 +162,7 @@
   "incomplete": [
    {
     "target": "text",
-    "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#F7F4EC\" style=\"font-family: &quo",
+    "html": "<text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#F2F8FB\" style=\"font-family: &quo",
     "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
    }
   ]

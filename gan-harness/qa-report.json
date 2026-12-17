@@ -3,9 +3,9 @@
   "checks": {
     "invalidVinAlert": "Un VIN comporte exactement 17 caractères (actuellement 6).",
     "invalidVinAriaInvalid": "true",
-    "liveH1": "Un VIN.\nToute l'histoire\n du véhicule.",
-    "liveSourceChip": 0,
-    "liveTitle": "CarTrace — Vérification VIN au Sénégal",
+    "liveH1": "2018 Toyota Corolla",
+    "liveSourceChip": 1,
+    "liveTitle": "2018 Toyota Corolla — Rapport VIN | CarTrace",
     "faq": {
       "before": "false",
       "after": "true",

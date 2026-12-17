@@ -3,7 +3,6 @@ import { Reveal } from './Reveal';
 import { SampleReportCard } from './SampleReportCard';
 import { VinForm } from './VinForm';
 import { Check } from './Icons';
-import { TricoloreDash } from './Tricolore';
 
 const ASSURANCES = ['Sans carte bancaire', 'Décodage immédiat', 'Source : NHTSA vPIC'];
 
@@ -24,7 +23,7 @@ export function Hero() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
         <Reveal>
           <p className="inline-flex items-center gap-2 rounded-[2px] border border-line-strong bg-surface px-3 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-primary">
-            <TricoloreDash />
+            <span className="h-1.5 w-1.5 rounded-[1px] bg-primary-bright" aria-hidden="true" />
             Rapport véhicule · Sénégal
           </p>
 

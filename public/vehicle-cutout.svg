@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Véhicule 4x4">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A74C4"/>
+      <stop offset="0.4" stop-color="#005A9C"/>
+      <stop offset="1" stop-color="#1B365D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A0E0EF"/>
+      <stop offset="0.55" stop-color="#60C1E5"/>
+      <stop offset="1" stop-color="#3E9FC9"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F8FB"/>
+      <stop offset="1" stop-color="#B9D2E3"/>
+    </linearGradient>
+    <clipPath id="frontWin"><path d="M234 120 L290 66 Q294 62 300 62 L380 61 Q386 61 386 67 L386 114 Q386 120 380 120 Z"/></clipPath>
+    <clipPath id="rearWin"><path d="M394 120 L394 67 Q394 61 400 61 L478 60 Q484 60 484 66 L484 114 Q484 120 478 120 Z"/></clipPath>
+    <clipPath id="quarterWin"><path d="M492 120 L492 66 Q492 60 498 60 L538 59 Q546 59 552 65 L600 104 Q606 109 606 116 L606 120 Z"/></clipPath>
+  </defs>
+
+  <!-- trace au sol -->
+  <path d="M64 282 H660" stroke="#B9D2E3" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 13" fill="none"/>
+  <path d="M52 282 H112 M612 282 H672" stroke="#60C1E5" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- wheel wells -->
+  <circle cx="156" cy="216" r="62" fill="#0A1A2F"/>
+  <circle cx="538" cy="216" r="62" fill="#0A1A2F"/>
+
+  <!-- main body -->
+  <path d="M46 216
+           L42 198 Q40 190 42 180 L42 156 Q42 146 52 142
+           L58 134 Q110 120 196 108
+           L262 60 Q268 54 278 54
+           L560 52 Q572 52 582 56
+           L648 106 Q660 113 670 121
+           Q676 126 676 136 L676 194 Q676 204 668 210 L662 218
+           L600 218 A62 62 0 0 0 476 218
+           L218 218 A62 62 0 0 0 94 218
+           L46 216 Z"
+        fill="url(#body)"/>
+
+  <!-- roof rails + spoiler -->
+  <path d="M286 46 L548 44" stroke="#0A1A2F" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M302 46 L302 55 M362 46 L362 55 M472 45 L472 54 M532 45 L532 53" stroke="#0A1A2F" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M556 51 Q576 53 594 63 L586 67 Q572 59 556 57 Z" fill="#12263F" stroke="#0A1A2F" stroke-width="1.5"/>
+
+  <!-- glass -->
+  <path d="M234 120 L290 66 Q294 62 300 62 L380 61 Q386 61 386 67 L386 114 Q386 120 380 120 Z" fill="url(#glass)" stroke="#0A1A2F" stroke-width="2.5"/>
+  <path d="M394 120 L394 67 Q394 61 400 61 L478 60 Q484 60 484 66 L484 114 Q484 120 478 120 Z" fill="url(#glass)" stroke="#0A1A2F" stroke-width="2.5"/>
+  <path d="M492 120 L492 66 Q492 60 498 60 L538 59 Q546 59 552 65 L600 104 Q606 109 606 116 L606 120 Z" fill="url(#glass)" stroke="#0A1A2F" stroke-width="2.5"/>
+
+  <!-- glass reflections -->
+  <g clip-path="url(#frontWin)" opacity="0.5">
+    <path d="M270 122 L322 60 L338 60 L286 122 Z" fill="#F2F8FB"/>
+    <path d="M306 122 L358 60 L366 60 L314 122 Z" fill="#F2F8FB" opacity="0.6"/>
+  </g>
+  <g clip-path="url(#rearWin)" opacity="0.45">
+    <path d="M420 122 L472 60 L487 60 L435 122 Z" fill="#F2F8FB"/>
+  </g>
+  <g clip-path="url(#quarterWin)" opacity="0.42">
+    <path d="M522 122 L572 60 L586 61 L540 122 Z" fill="#F2F8FB"/>
+  </g>
+
+  <!-- beltline trim -->
+  <path d="M222 121 L654 121" stroke="#A0E0EF" stroke-width="2" opacity="0.55" stroke-linecap="round"/>
+
+  <!-- side mirror -->
+  <path d="M228 121 L212 117" stroke="#0A1A2F" stroke-width="4" stroke-linecap="round"/>
+  <rect x="186" y="105" width="30" height="15" rx="5" fill="#12263F" stroke="#0A1A2F" stroke-width="1.5"/>
+  <path d="M191 109 L210 108" stroke="#60C1E5" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+
+  <!-- door seams + handles -->
+  <g fill="none" stroke="#0A1A2F" stroke-width="1.7" opacity="0.5" stroke-linecap="round">
+    <path d="M238 124 C234 152 228 180 220 206"/>
+    <path d="M390 124 C392 154 390 182 388 206"/>
+    <path d="M486 124 C488 154 488 182 488 206"/>
+  </g>
+  <g fill="#D8E7F0" stroke="#0A1A2F" stroke-width="1.2">
+    <rect x="334" y="137" width="30" height="7" rx="3.5"/>
+    <rect x="438" y="136" width="30" height="7" rx="3.5"/>
+  </g>
+
+  <!-- body highlights -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M64 138 Q130 124 192 114" stroke="#A0E0EF" stroke-width="2" opacity="0.55"/>
+    <path d="M84 170 C250 162 470 158 660 146" stroke="#60C1E5" stroke-width="2" opacity="0.38"/>
+    <path d="M282 58 Q430 53 560 55" stroke="#A0E0EF" stroke-width="1.8" opacity="0.45"/>
+  </g>
+
+  <!-- cladding -->
+  <g fill="none" stroke="#0A1A2F">
+    <path d="M92 218 A64 64 0 0 1 220 218" stroke-width="10"/>
+    <path d="M474 218 A64 64 0 0 1 602 218" stroke-width="10"/>
+  </g>
+  <path d="M42 190 Q42 202 48 206 L98 208 L98 218 Q68 222 46 216 L42 196 Z" fill="#0A1A2F"/>
+  <path d="M226 207 L470 207 L470 224 L226 224 Z" fill="#0A1A2F" opacity="0.94"/>
+  <path d="M232 225 L464 225 L456 234 L240 234 Z" fill="#0A1A2F"/>
+  <path d="M602 208 L672 204 Q674 210 668 214 L662 218 L602 220 Z" fill="#0A1A2F"/>
+
+  <!-- headlight -->
+  <path d="M46 154 Q56 139 84 136 L112 132 Q118 136 115 146 L108 157 Q74 159 48 160 Z" fill="#A0E0EF" stroke="#0A1A2F" stroke-width="2"/>
+  <path d="M62 146 Q76 140 98 137" fill="none" stroke="#F2F8FB" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <path d="M48 186 L68 186 L66 194 L50 194 Z" fill="#A0E0EF" opacity="0.85"/>
+  <path d="M42 162 L50 162 L50 186 L42 186 Z" fill="#12263F" opacity="0.8"/>
+
+  <!-- taillight -->
+  <path d="M669 124 Q674 127 674 137 L674 160 Q666 162 658 158 L660 132 Q662 126 669 124 Z" fill="#A0E0EF" stroke="#0A1A2F" stroke-width="2"/>
+
+  <!-- wheels -->
+  <g>
+    <circle cx="156" cy="216" r="50" fill="#0A1A2F"/>
+    <circle cx="156" cy="216" r="43" fill="none" stroke="#12263F" stroke-width="2.5"/>
+    <circle cx="156" cy="216" r="30" fill="url(#rim)" stroke="#0A1A2F" stroke-width="2"/>
+    <circle cx="156" cy="216" r="21" fill="none" stroke="#4E6478" stroke-width="1.5" opacity="0.55"/>
+    <g fill="#1B365D">
+      <rect x="151.5" y="186" width="9" height="22" rx="3"/>
+      <rect x="151.5" y="186" width="9" height="22" rx="3" transform="rotate(72 156 216)"/>
+      <rect x="151.5" y="186" width="9" height="22" rx="3" transform="rotate(144 156 216)"/>
+      <rect x="151.5" y="186" width="9" height="22" rx="3" transform="rotate(216 156 216)"/>
+      <rect x="151.5" y="186" width="9" height="22" rx="3" transform="rotate(288 156 216)"/>
+    </g>
+    <circle cx="156" cy="216" r="10" fill="#1B365D"/>
+    <circle cx="156" cy="216" r="4" fill="#A0E0EF"/>
+  </g>
+  <g>
+    <circle cx="538" cy="216" r="50" fill="#0A1A2F"/>
+    <circle cx="538" cy="216" r="43" fill="none" stroke="#12263F" stroke-width="2.5"/>
+    <circle cx="538" cy="216" r="30" fill="url(#rim)" stroke="#0A1A2F" stroke-width="2"/>
+    <circle cx="538" cy="216" r="21" fill="none" stroke="#4E6478" stroke-width="1.5" opacity="0.55"/>
+    <g fill="#1B365D">
+      <rect x="533.5" y="186" width="9" height="22" rx="3"/>
+      <rect x="533.5" y="186" width="9" height="22" rx="3" transform="rotate(72 538 216)"/>
+      <rect x="533.5" y="186" width="9" height="22" rx="3" transform="rotate(144 538 216)"/>
+      <rect x="533.5" y="186" width="9" height="22" rx="3" transform="rotate(216 538 216)"/>
+      <rect x="533.5" y="186" width="9" height="22" rx="3" transform="rotate(288 538 216)"/>
+    </g>
+    <circle cx="538" cy="216" r="10" fill="#1B365D"/>
+    <circle cx="538" cy="216" r="4" fill="#A0E0EF"/>
+  </g>
+</svg>

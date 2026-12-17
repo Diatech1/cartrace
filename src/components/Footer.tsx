@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Logo } from './Logo';
+import { TricoloreRail } from './Tricolore';
 
 const SERVICE_LINKS = [
   { to: '/#verifier', label: 'Vérifier un VIN' },
@@ -10,7 +11,8 @@ const SERVICE_LINKS = [
 
 export function Footer() {
   return (
-    <footer className="no-print bg-ink pb-10 pt-16 text-paper">
+    <footer className="no-print relative bg-ink pb-10 pt-16 text-paper">
+      <TricoloreRail className="pointer-events-none absolute inset-x-0 top-0 h-[2px]" />
       <div className="mx-auto max-w-6xl px-5">
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>

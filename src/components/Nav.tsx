@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Logo } from './Logo';
+import { TricoloreRail } from './Tricolore';
 import { Menu, X } from './Icons';
 
 const LINKS = [
@@ -24,6 +25,7 @@ export function Nav() {
 
   return (
     <header className="no-print sticky top-0 z-50 border-b border-white/10 bg-ink/95 backdrop-blur-md">
+      <TricoloreRail className="pointer-events-none absolute inset-x-0 top-0 h-[2px]" />
       <div className="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-5">
         <Link to="/" aria-label="CarTrace — accueil" onClick={() => setOpen(false)}>
           <Logo inverted />

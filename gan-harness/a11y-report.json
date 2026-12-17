@@ -160,16 +160,6 @@
     "summary": "Fix any of the following: Element's background color could not be determined because it is overlapped by another element"
    },
    {
-    "target": ".pt-3.tracking-\\[0\\.12em\\].border-t > span:nth-child(1)",
-    "html": "<span>Source : NHTSA vPIC</span>",
-    "summary": "Fix any of the following: Element's background color could not be determined because it partially overlaps other elements"
-   },
-   {
-    "target": ".pt-3.tracking-\\[0\\.12em\\].border-t > span:nth-child(2)",
-    "html": "<span>Aperçu — contrôles simulés</span>",
-    "summary": "Fix any of the following: Element's background color could not be determined because it partially overlaps other elements"
-   },
-   {
     "target": ".reveal.is-visible:nth-child(1) > .tracking-\\[0\\.18em\\].text-xs.text-accent",
     "html": "<p class=\"text-xs font-semibold uppercase tracking-[0.18em] text-accent\">Aperçu du rapport</p>",
     "summary": "Fix any of the following: Element's background color could not be determined due to a background gradient"

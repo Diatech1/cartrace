@@ -77,17 +77,7 @@ export function Hero() {
         </Reveal>
 
         <Reveal delay={120}>
-          <div className="relative isolate">
-            <div className="relative z-10">
-              <SampleReportCard />
-            </div>
-            <img
-              src="/vehicle-cutout.svg"
-              alt=""
-              aria-hidden="true"
-              className="pointer-events-none relative z-0 mx-auto -mt-8 w-[86%] max-w-[440px] select-none lg:-mt-5 lg:ml-auto lg:mr-[-16px] lg:w-[84%] lg:max-w-none"
-            />
-          </div>
+          <SampleReportCard />
         </Reveal>
       </div>
     </section>
